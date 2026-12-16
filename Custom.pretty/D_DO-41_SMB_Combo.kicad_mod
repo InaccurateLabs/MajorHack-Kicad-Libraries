@@ -56,26 +56,6 @@
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start 0 0)
-		(end 2.93 0)
-		(stroke
-			(width 0.6)
-			(type solid)
-		)
-		(layer "F.Cu")
-		(uuid "5b3bbed2-ad22-4d99-9a73-0c12126da1d5")
-	)
-	(fp_line
-		(start 10.16 0)
-		(end 7.23 0)
-		(stroke
-			(width 0.6)
-			(type solid)
-		)
-		(layer "F.Cu")
-		(uuid "7d7683b4-7657-419b-868a-df1d268153b8")
-	)
-	(fp_line
 		(start 1.42 -2.15)
 		(end 1.42 2.15)
 		(stroke
