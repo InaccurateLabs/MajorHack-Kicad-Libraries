@@ -1,0 +1,307 @@
+(footprint "ADS1115 Module"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 11.43 -15.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "97f0a5dd-e3db-4c3c-bac9-e24ceec0f70e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "ADS1115 Module"
+		(at 11.43 -14 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "12e2ff03-e441-4b15-800e-56b0ce3afb21")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ads1015.pdf"
+		(at 11.43 -15 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a636d4a4-53ff-4811-a19e-a318f484a823")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "ADS1115 A-D module"
+		(at 11.43 -15 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fc68a88d-ffc8-4eb5-a4be-1980e108f996")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "TSSOP*3x3mm*P0.5mm*")
+	(sheetname "/")
+	(sheetfile "Payphone_coin_board_v2.kicad_sch")
+	(attr smd exclude_from_pos_files)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2.57 -15)
+		(end 25.43 2.2)
+		(radius 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "34a2f096-3d78-44a5-bcc1-19043c4efaa7")
+	)
+	(fp_rect
+		(start -2.5 -15)
+		(end 25.5 2.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "22e568cb-0a09-4944-9cff-722bf0ec56a3")
+	)
+	(fp_text user "VDD"
+		(at 0 -2.54 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "49c33df4-9252-489e-90da-9eaac2725fac")
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "GND"
+		(at 2.54 -2.54 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "b7197833-b23b-4272-8939-80b8334ce858")
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "SCL"
+		(at 5.08 -2.54 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "448b4bb2-51ed-474a-924a-119ef0fb3f7a")
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "SDA"
+		(at 7.62 -2.54 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "14cfb407-7d73-45d2-b5b4-995266d86e05")
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "ADDR"
+		(at 10.16 -2.54 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "8c29682c-6269-48d4-ae83-f437a17ba47e")
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "ALRT"
+		(at 12.7 -2.54 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "661f47b2-52c0-4522-9c08-dbcaa90ad1ec")
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "A0"
+		(at 15.24 -2.54 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "71d8ac35-7671-4e77-b948-b3c2a82c471b")
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "A1"
+		(at 17.78 -2.54 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "0366f022-7829-43bf-ba08-f06a4bac363c")
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "A2"
+		(at 20.32 -2.54 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "5b5c9c7d-7c00-4b29-88f3-0e97a6237732")
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "A3"
+		(at 22.86 -2.54 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "086052f3-2c14-488a-af8b-88fcaa4aeeae")
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 11.43 -12.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "676e24a2-4458-469b-9189-f7edf8186632")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0 90)
+		(size 2.54 1.27)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "99c24fbb-ac03-4d2f-8459-7763aaff6708")
+	)
+	(pad "2" thru_hole roundrect
+		(at 2.54 0 90)
+		(size 2.54 1.27)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "e4fb1c82-0961-4cdf-afe0-62a6f8c3eb85")
+	)
+	(pad "3" thru_hole roundrect
+		(at 5.08 0 90)
+		(size 2.54 1.27)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "ef6b9833-1ac8-4d94-8b65-f0c546357e78")
+	)
+	(pad "4" thru_hole roundrect
+		(at 7.62 0 90)
+		(size 2.54 1.27)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "3fe8a243-302d-4c09-9207-823e47548956")
+	)
+	(pad "5" thru_hole roundrect
+		(at 10.16 0 90)
+		(size 2.54 1.27)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "df561c3f-7b4f-42c0-9c32-793e64186dd3")
+	)
+	(pad "6" thru_hole roundrect
+		(at 12.7 0 90)
+		(size 2.54 1.27)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "4a7b0f2b-44d5-4179-b5df-8d31c604e1e9")
+	)
+	(pad "7" thru_hole roundrect
+		(at 15.24 0 90)
+		(size 2.54 1.27)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "06ff898d-c0d3-4112-9ed3-653a943e80f7")
+	)
+	(pad "8" thru_hole roundrect
+		(at 17.78 0 90)
+		(size 2.54 1.27)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "9f57f5c6-dff9-4f60-914a-25e6bf6c8830")
+	)
+	(pad "9" thru_hole roundrect
+		(at 20.32 0 90)
+		(size 2.54 1.27)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "f3e78de8-d7ba-4c5f-9973-e53c0daf83e7")
+	)
+	(pad "10" thru_hole roundrect
+		(at 22.86 0 90)
+		(size 2.54 1.27)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "b01fd174-cec8-4e1c-90c1-17b74fd0857d")
+	)
+	(embedded_fonts no)
+)

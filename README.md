@@ -31,6 +31,11 @@ from library" needs this repo checked out and registered.
 | `BK3266SR` | Beken BK3266SR Bluetooth transmit/receive audio module (F-6988 board), 40-pad SMD |
 | `Choke_Schaffner_RC212-0.5-10M` | Schaffner RC212 current-compensated (common-mode) choke |
 | `RJ12_withHeader` | 6P6C RJ12 jack with a matching pin header for the same six lines (Analog Redial v7) |
+| `WS3222D` | Willsemi WS3222D over-voltage-protection load switch, 28 V in, 3 A, adjustable OVLO; EP (pin 9) to GND (Analog Redial v7) |
+| `ADS1115_module` | ADS1115 16-bit A-D converter breakout module (Coin Return board) |
+| `IRF630` | N-channel MOSFET, 200 V, 9 A, TO-220 (Coin Return board) |
+| `UC3843AN-new` | Current-mode PWM controller, 8.4 V / 7.6 V UVLO, PDIP-8 (Coin Return board) |
+| `UF4003` | Ultrafast rectifier, 200 V, 1 A, DO-41 (Coin Return board) |
 
 ## Footprints (`Custom.pretty/`)
 
@@ -55,6 +60,9 @@ from library" needs this repo checked out and registered.
 | `CP_Radial_D8.0mm_P3.50mm_CP_Elec_8x10.5_Hybrid.kicad_mod` | Hybrid electrolytic: THT radial D8 mm, 3.5 mm pitch, or SMD 8x10.5 mm on one footprint, fit one. Pad 1 = + (Analog Redial v7) |
 | `Barrel_Jack_PTH_Slot_tight_DC-050-20_Hybrid.kicad_mod` | Hybrid DC barrel jack, DC-050-20 (LCSC C22435680) with tight plated slots, SparkFun-based (Analog Redial v7) |
 | `CP_Elec_8x10_dual_THT_3.5mm.kicad_mod` | Hybrid electrolytic: SMD Nichicon 8x10 mm or THT radial, 3.5 mm pitch, on one footprint, fit one (Coin Return board v2). Near twin of the 8x10.5 hybrid above |
+| `WS3222D_WDFN-8_2x2mm_P0.5mm.kicad_mod` | WDFN-8 2x2 mm, 0.5 mm pitch, exposed pad, for the WS3222D (from JLCPCB/EasyEDA C239703; Analog Redial v7) |
+| `TF-01A.kicad_mod` | MicroSD (TF) card socket, push-push, SMD, 1.85 mm high, with locating pins (Analog Redial v7) |
+| `ADS1115 Module.kicad_mod` | Footprint for the ADS1115 breakout module's pin header (Coin Return board) |
 
 ## Provenance
 
