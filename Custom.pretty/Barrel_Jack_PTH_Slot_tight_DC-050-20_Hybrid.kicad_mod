@@ -1,0 +1,486 @@
+(footprint "Barrel_Jack_PTH_Slot_tight_DC-050-20_Hybrid"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(tags "SparkFun barrel jack DC-050-20 C22435680 hybrid")
+	(property "Reference" "REF**"
+		(at -4.3 3.1 0)
+		(layer "F.Fab")
+		(uuid "46019085-3ecf-4b99-ab37-197698f36272")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "Power_Jack_PTH_Slot"
+		(at -4.4 4 0)
+		(layer "F.Fab")
+		(uuid "15875aa9-f17c-4f82-8b15-e97975219265")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "871f533d-6381-48c3-b2a4-11029069b3fa")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "DC barrel jack, two options on one footprint: PTH PJ-202A style (slots GND, GNDBREAK, PWR) or SMD HanElectricity DC-050-20 (LCSC C22435680, pads 1-3, pin functions not yet mapped). Fit one."
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6bf88799-736a-40c3-a8bb-a714bd7e8948")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -6.7 -3.85)
+		(end -6.7 -2.25)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "cd4e7634-e4f0-4ecd-992e-569ebc0ae57d")
+	)
+	(fp_line
+		(start -6.7 -3.85)
+		(end -4.85 -3.85)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "3147acae-970a-4527-8504-f4e52e908aca")
+	)
+	(fp_line
+		(start -6.7 3.85)
+		(end -6.7 2.25)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f573043d-1b45-4b28-b3d2-0390dcb81653")
+	)
+	(fp_line
+		(start -4.4 3.85)
+		(end -6.7 3.85)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b96a7e68-a3ea-450e-b070-389f2bfbc31b")
+	)
+	(fp_line
+		(start -4.4 4.5)
+		(end -4.4 3.85)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "16da9c7e-1ef4-465a-b04d-6c4f281f3d05")
+	)
+	(fp_line
+		(start -4.4 4.5)
+		(end 7.6 4.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dac908a0-159f-4838-98f8-578b2d25741a")
+	)
+	(fp_line
+		(start 7.6 -4.5)
+		(end -0.9 -4.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "711686c8-9027-4334-a75d-acd96ca42dfd")
+	)
+	(fp_line
+		(start 7.6 -4.5)
+		(end 7.6 4.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "45425866-8e90-4714-b887-35fc05a84e3a")
+	)
+	(fp_line
+		(start -7 -4.5)
+		(end -7 -1.2)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(layer "F.Fab")
+		(uuid "477322de-0cfb-4e88-8f68-6edde404c0df")
+	)
+	(fp_line
+		(start -7 -1.2)
+		(end -6.2 -1.2)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(layer "F.Fab")
+		(uuid "b15e46eb-d3ff-44f0-9dd8-c6ecf70ceaf0")
+	)
+	(fp_line
+		(start -6.95 -4.5)
+		(end -7 -4.5)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(layer "F.Fab")
+		(uuid "0ccd51a2-31de-4b61-aeeb-62ffc409c333")
+	)
+	(fp_line
+		(start -6.7 -3.85)
+		(end -6.7 -1.55)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "58d5c257-4bf3-45b4-a69a-02f2565e983c")
+	)
+	(fp_line
+		(start -6.7 -3.85)
+		(end -4.4 -3.85)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "dfb6a1aa-e714-4bd5-bb16-cb292290299e")
+	)
+	(fp_line
+		(start -6.7 -1.55)
+		(end -6.25 -1.55)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "ddd2dd1c-9d0f-471a-889f-7d3098fdac63")
+	)
+	(fp_line
+		(start -6.7 1.55)
+		(end -6.25 1.55)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "680643f7-e668-46f4-83e4-26ea6023b0aa")
+	)
+	(fp_line
+		(start -6.7 3.85)
+		(end -6.7 1.55)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "a68bc105-5ba7-403a-b062-cc13c18f2cfc")
+	)
+	(fp_line
+		(start -6.25 -1.55)
+		(end -6.25 1.55)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "99d69d16-d675-470d-be52-ac94c3eaaf10")
+	)
+	(fp_line
+		(start -6.2 -1.2)
+		(end -6.2 4.5)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(layer "F.Fab")
+		(uuid "a9cda6b0-e865-4240-b6ec-f661003fcbe3")
+	)
+	(fp_line
+		(start -6.2 4.5)
+		(end -6.2 4.45)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(layer "F.Fab")
+		(uuid "6cbe5c0c-c1dd-4f6f-97d3-cd65a8233188")
+	)
+	(fp_line
+		(start -6.2 4.5)
+		(end -4.881 4.5)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(layer "F.Fab")
+		(uuid "4d9eb55a-961c-4460-af55-8c1ef1ca5204")
+	)
+	(fp_line
+		(start -4.881 -4.5)
+		(end -6.95 -4.5)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(layer "F.Fab")
+		(uuid "bea6254c-9e8e-4f7f-9843-9bec5b4314ab")
+	)
+	(fp_line
+		(start -4.4 -3.85)
+		(end -4.4 -4.5)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "3104c033-92c0-4c25-8230-676864ef725a")
+	)
+	(fp_line
+		(start -4.4 3.85)
+		(end -6.7 3.85)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "0a459e5b-4766-403f-ae46-ab1994844342")
+	)
+	(fp_line
+		(start -4.4 4.5)
+		(end -4.4 3.85)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "b294237f-1553-44a4-82c7-5fb7a4398d9c")
+	)
+	(fp_line
+		(start -4.4 4.5)
+		(end 7.6 4.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "26c74949-66ff-4284-a686-54daf24c857d")
+	)
+	(fp_line
+		(start -2.1188 4.5)
+		(end 1.2188 4.5)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(layer "F.Fab")
+		(uuid "ecea4dce-1fcf-47b1-87d0-bbe5894bc0e4")
+	)
+	(fp_line
+		(start 1.2188 -4.5)
+		(end -2.1188 -4.5)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(layer "F.Fab")
+		(uuid "d99f45ff-99b4-40e4-b992-580472f33366")
+	)
+	(fp_line
+		(start 3.9811 4.5)
+		(end 7.15 4.5)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(layer "F.Fab")
+		(uuid "74ba8718-e869-47f2-805d-a3f0734a9b5f")
+	)
+	(fp_line
+		(start 7.15 4.5)
+		(end 7.6 4.5)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(layer "F.Fab")
+		(uuid "85b36756-d7c1-4e80-be4e-a2ab4d5630df")
+	)
+	(fp_line
+		(start 7.6 -4.5)
+		(end -4.4 -4.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4ad9de70-d637-4177-811e-abf58623a931")
+	)
+	(fp_line
+		(start 7.6 -4.5)
+		(end 3.9811 -4.5)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(layer "F.Fab")
+		(uuid "27e229bb-77b2-4d52-9bbc-2946a00a3ce8")
+	)
+	(fp_line
+		(start 7.6 -4.5)
+		(end 7.6 4.5)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "caa44f92-ef1e-463b-946d-92e5b49098c7")
+	)
+	(fp_line
+		(start 7.6 4.5)
+		(end 7.6 -4.5)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(layer "F.Fab")
+		(uuid "0f7192f4-4125-4170-b464-8bd18c18c7e7")
+	)
+	(fp_text user "DC-050-20 (SMD)"
+		(at 0.5 -2.5 0)
+		(layer "F.Fab")
+		(uuid "dc250434-bc8e-4713-bc54-8a5f4ccdccf4")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at -1.8 0)
+		(size 1.8 1.8)
+		(drill 1.8)
+		(layers "*.Cu" "*.Mask")
+		(uuid "a1a2ebec-e91c-4623-a445-a257f96cdbc6")
+	)
+	(pad "" np_thru_hole circle
+		(at 2.7 0)
+		(size 1.6 1.6)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(uuid "83de3fae-0d32-48af-9a44-046e198f6fe1")
+	)
+	(pad "GND" thru_hole oval
+		(at 0 0 90)
+		(size 4 2)
+		(drill oval 3 0.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "16029be0-a2d3-4498-b0ba-2ffaf0bd19cc")
+	)
+	(pad "GND" smd rect
+		(at 2.6 -5.75)
+		(size 2.3 2.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e4c247d7-21d0-49b7-9625-7c649ce4aa84")
+	)
+	(pad "GNDBREAK" smd rect
+		(at -3.5 -5.75)
+		(size 2.3 2.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2a69c365-4ccb-4923-a68b-de01ee0b73eb")
+	)
+	(pad "GNDBREAK" thru_hole oval
+		(at -3.048 -4.699)
+		(size 4 2)
+		(drill oval 3 0.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3a920dbf-e9a1-4036-bea9-54dbfaa96aae")
+	)
+	(pad "PWR" thru_hole oval
+		(at -5.969 0 90)
+		(size 4.6 2.3)
+		(drill oval 3.6 0.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ad210d48-4777-40cf-97fd-a9464a6b9fbf")
+	)
+	(pad "PWR" smd rect
+		(at -3.5 5.75)
+		(size 2.3 2.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e65e848f-06f6-45c3-81b5-480336fa4818")
+	)
+	(pad "PWR" smd rect
+		(at 2.6 5.75)
+		(size 2.3 2.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b5020c7b-0252-46cc-9383-770e69f27e85")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Connector.3dshapes/Power_Jack_PTH.step"
+		(offset
+			(xyz 7.6 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 -90)
+		)
+	)
+	(model "${KICAD10_3RD_PARTY}/JLCImport.3dshapes/DC-050-20.wrl"
+		(hide yes)
+		(offset
+			(xyz 0.352 0 0.1)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 90)
+		)
+	)
+)

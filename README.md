@@ -30,6 +30,7 @@ from library" needs this repo checked out and registered.
 | `BM64SPKS1MC2-0003AA` | Microchip BM64 Bluetooth 5.0 stereo audio module, Class 2, DSPK 2.1.5 firmware, 43-pad SMD with RF shield |
 | `BK3266SR` | Beken BK3266SR Bluetooth transmit/receive audio module (F-6988 board), 40-pad SMD |
 | `Choke_Schaffner_RC212-0.5-10M` | Schaffner RC212 current-compensated (common-mode) choke |
+| `RJ12_withHeader` | 6P6C RJ12 jack with a matching pin header for the same six lines (Analog Redial v7) |
 
 ## Footprints (`Custom.pretty/`)
 
@@ -49,6 +50,10 @@ from library" needs this repo checked out and registered.
 | `Relay_SPST_TE_T9GS1L14-5.kicad_mod` | TE Connectivity PCH-series SPST (1 Form A) miniature PCB relay |
 | `Choke_Schaffner_RC212-7.4x12.7mm.kicad_mod` | Schaffner RC212 common-mode choke, 7.4×12.7 mm body |
 | `TestPoint_Pad_4mmx6mm.kicad_mod` | 4 mm SMD test point pad |
+| `RJ12_Amphenol_87180_Horizontal_with_pinHeader.kicad_mod` | Amphenol 87180 RJ12/RJ11 jack, horizontal, tab down, plus a pin header on the same six lines (Analog Redial v7) |
+| `D_DO-41_SMB_Combo.kicad_mod` | Hybrid diode: DO-41 through-hole or SMB (DO-214AA) SMD on one footprint, fit one. Pin 1 = cathode (Analog Redial v7) |
+| `CP_Radial_D8.0mm_P3.50mm_CP_Elec_8x10.5_Hybrid.kicad_mod` | Hybrid electrolytic: THT radial D8 mm, 3.5 mm pitch, or SMD 8x10.5 mm on one footprint, fit one. Pad 1 = + (Analog Redial v7) |
+| `Barrel_Jack_PTH_Slot_tight_DC-050-20_Hybrid.kicad_mod` | Hybrid DC barrel jack, DC-050-20 (LCSC C22435680) with tight plated slots, SparkFun-based (Analog Redial v7) |
 
 ## Provenance
 
