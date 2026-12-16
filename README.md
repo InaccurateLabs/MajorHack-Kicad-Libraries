@@ -54,6 +54,7 @@ from library" needs this repo checked out and registered.
 | `D_DO-41_SMB_Combo.kicad_mod` | Hybrid diode: DO-41 through-hole or SMB (DO-214AA) SMD on one footprint, fit one. Pin 1 = cathode (Analog Redial v7) |
 | `CP_Radial_D8.0mm_P3.50mm_CP_Elec_8x10.5_Hybrid.kicad_mod` | Hybrid electrolytic: THT radial D8 mm, 3.5 mm pitch, or SMD 8x10.5 mm on one footprint, fit one. Pad 1 = + (Analog Redial v7) |
 | `Barrel_Jack_PTH_Slot_tight_DC-050-20_Hybrid.kicad_mod` | Hybrid DC barrel jack, DC-050-20 (LCSC C22435680) with tight plated slots, SparkFun-based (Analog Redial v7) |
+| `CP_Elec_8x10_dual_THT_3.5mm.kicad_mod` | Hybrid electrolytic: SMD Nichicon 8x10 mm or THT radial, 3.5 mm pitch, on one footprint, fit one (Coin Return board v2). Near twin of the 8x10.5 hybrid above |
 
 ## Provenance
 
