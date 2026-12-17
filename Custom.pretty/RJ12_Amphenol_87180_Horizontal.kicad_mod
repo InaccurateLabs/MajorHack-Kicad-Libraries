@@ -380,15 +380,15 @@
 		(uuid "60f6db18-30e9-4101-8493-69a06b5b3fba")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../libraries/Custom.3dshapes/87180-066LF.step"
+	(model "${HOME}/Documents/KiCad/Custom/Custom.3dshapes/87180-062LF.step"
 		(offset
-			(xyz 0 0 0)
+			(xyz 3.25 -8.95 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 0)
+			(xyz -90 -0 -0)
 		)
 	)
 )

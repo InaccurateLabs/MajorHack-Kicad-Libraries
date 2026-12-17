@@ -1487,5 +1487,16 @@
 		(remove_unused_layers no)
 		(uuid "464a4563-22b8-45b3-9881-8e0fd11338cc")
 	)
+	(model "${HOME}/Documents/KiCad/Custom/Custom.3dshapes/ESP32-C6-DevKitC-1.step"
+		(offset
+			(xyz 11.5 -50 3)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
 	(embedded_fonts no)
 )
